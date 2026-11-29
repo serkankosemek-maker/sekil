@@ -1,0 +1,58 @@
+# Eksen
+
+**A variable pixel typeface: one axis, six pixel shapes.**
+
+![Eksen shapes](documentation/eksen-shapes.png)
+
+Eksen is built on the same 16-pixel skeleton as [Modul](https://github.com/serkankosemek-maker/modul), but every letter is made of one single pixel. A variable axis changes that pixel, and every letter changes with it: square, dot, diamond, plus, barcode bar and scanline. Every value in between is a shape of its own.
+
+![Along the axis](documentation/eksen-axis.png)
+
+## The axis
+
+`ELSH` (Element Shape), 0 to 100, default 0. It is registered in the [Google Fonts Axis Registry](https://github.com/google/fonts/tree/main/axisregistry).
+
+| ELSH | Pixel |
+|---|---|
+| 0 | Square |
+| 20 | Dot |
+| 40 | Diamond |
+| 60 | Plus |
+| 80 | Bar |
+| 100 | Scanline |
+
+```css
+font-family: 'Eksen';
+font-variation-settings: 'ELSH' 20;   /* dots */
+```
+
+![Eksen dot](documentation/eksen-dot.png)
+
+## Specs
+
+- One variable font: `Eksen[ELSH].ttf`
+- Cap height 10 px, x-height 7 px, ascenders 11 px, descender 3 px; 1 pixel = 128 units of a 2048-unit em; default line height 1.25 em
+- Latin: Turkish and all Western, Central and Eastern European alphabets (GF Latin Core), 361 characters plus 14 combining marks
+- OpenType: `kern`, `tnum` (tabular figures), `zero` (slashed zero), `ccmp`, `mark`, `mkmk`
+
+## Building
+
+The letters are defined pixel by pixel in Python (`sources/glifler.py`, `sources/genis.py`) and shared with Modul. `sources/eksen.py` builds every letter from components of one `pixel` glyph and gives only that glyph its variations. Every build gives byte-identical fonts.
+
+```
+cd sources
+pip install -r requirements.txt
+python eksen.py ../fonts   # writes fonts/ttf and fonts/woff2
+```
+
+## License
+
+Copyright 2026 The Eksen Project Authors. This Font Software is licensed under the SIL Open Font License, Version 1.1 (see `OFL.txt`). The license is also available with a FAQ at https://openfontlicense.org
+
+## Author
+
+Serkan KÖSEMEK, Istanbul. More: [barkodyap.com/font](https://barkodyap.com/font)
+
+---
+
+**Türkçe:** Eksen, değişken bir piksel fonttur: tek bir eksen her pikseli kareden noktaya, elmasa, artıya, barkod çubuğuna ve tarama çizgisine çevirir. Ücretsizdir; SIL Open Font License 1.1 ile kişisel ve ticari işlerde kullanılabilir, değiştirilebilir ve dağıtılabilir.

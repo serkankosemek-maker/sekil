@@ -1,0 +1,4 @@
+# This is the official list of project authors for copyright purposes.
+# Names should be added to this file as: Name or Organization <email address>
+
+Serkan KÖSEMEK
