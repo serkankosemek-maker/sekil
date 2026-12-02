@@ -1,4 +1,4 @@
-"""Eksen değişken fontunu üretir: python eksen.py ../fonts  →  fonts/ttf/Eksen[ELSH].ttf ve fonts/woff2/
+"""Şekil değişken fontunu üretir: python sekil.py ../fonts  →  fonts/ttf/Sekil[ELSH].ttf ve fonts/woff2/
 
 Harf iskeletleri Modul ile ortaktır (glifler.py, genis.py). Her harf tek bir 'pixel' glifinin bileşenlerinden kurulur.
 Değişkenlik yalnızca o pikseldedir: ELSH (Element Shape) ekseni pikseli kareden noktaya, elmasa, artıya, barkod
@@ -15,12 +15,12 @@ from build import pixels, PX
 from genis import full_set, MARKS
 import build_pro as bp
 
-FAMILY = 'Eksen'
-VERSION = '1.000'  # Google Fonts en az 1.000 ister; herkese açık ad yalnızca "Eksen"
-REPO = 'https://github.com/serkankosemek-maker/eksen'
+FAMILY = 'Sekil'   # iç ad ASCII (Google Fonts kuralı); herkese açık yazım "Şekil". Eski adı Eksen'di (2026-12-02, ad çakışması)
+VERSION = '1.000'  # Google Fonts en az 1.000 ister; herkese açık ad yalnızca "Şekil"
+REPO = 'https://github.com/serkankosemek-maker/sekil'
 UPM = 2048
 LINE_ASC, LINE_DESC = 15 * PX, -5 * PX   # satır aralığı 20 px = 1,25 em (Google Fonts en az 1,2 ister)
-DESC = ('Eksen: a variable pixel typeface. One axis turns every pixel from square to dot, diamond, plus, '
+DESC = ('Sekil: a variable pixel typeface. One axis turns every pixel from square to dot, diamond, plus, '
         'barcode bar and scanline.')
 N = 24          # her piksel şekli 24 noktalı tek bir kontur; durakların hepsi aynı nokta sayısında, ara değerler kayar
 H = PX / 2
