@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eng" format="2">
+  <advance width="768"/>
+  <unicode hex="014B"/>
+  <outline>
+    <component base="pixel" yOffset="768"/>
+    <component base="pixel" xOffset="128" yOffset="768"/>
+    <component base="pixel" xOffset="256" yOffset="768"/>
+    <component base="pixel" xOffset="384" yOffset="768"/>
+    <component base="pixel" yOffset="640"/>
+    <component base="pixel" xOffset="512" yOffset="640"/>
+    <component base="pixel" yOffset="512"/>
+    <component base="pixel" xOffset="512" yOffset="512"/>
+    <component base="pixel" yOffset="384"/>
+    <component base="pixel" xOffset="512" yOffset="384"/>
+    <component base="pixel" yOffset="256"/>
+    <component base="pixel" xOffset="512" yOffset="256"/>
+    <component base="pixel" yOffset="128"/>
+    <component base="pixel" xOffset="512" yOffset="128"/>
+    <component base="pixel"/>
+    <component base="pixel" xOffset="512"/>
+    <component base="pixel" xOffset="512" yOffset="-128"/>
+    <component base="pixel" xOffset="256" yOffset="-256"/>
+    <component base="pixel" xOffset="384" yOffset="-256"/>
+  </outline>
+</glyph>

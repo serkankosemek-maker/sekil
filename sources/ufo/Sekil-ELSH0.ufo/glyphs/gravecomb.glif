@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb" format="2">
+  <unicode hex="0300"/>
+  <outline>
+    <component base="pixel" xOffset="-640" yOffset="1152"/>
+    <component base="pixel" xOffset="-512" yOffset="1024"/>
+  </outline>
+</glyph>

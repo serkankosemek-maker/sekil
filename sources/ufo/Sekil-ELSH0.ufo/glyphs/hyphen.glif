@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hyphen" format="2">
+  <advance width="640"/>
+  <unicode hex="002D"/>
+  <unicode hex="2010"/>
+  <unicode hex="2011"/>
+  <outline>
+    <component base="pixel" yOffset="512"/>
+    <component base="pixel" xOffset="128" yOffset="512"/>
+    <component base="pixel" xOffset="256" yOffset="512"/>
+    <component base="pixel" xOffset="384" yOffset="512"/>
+  </outline>
+</glyph>

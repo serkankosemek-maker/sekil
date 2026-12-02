@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equal" format="2">
+  <advance width="768"/>
+  <unicode hex="003D"/>
+  <outline>
+    <component base="pixel" yOffset="640"/>
+    <component base="pixel" xOffset="128" yOffset="640"/>
+    <component base="pixel" xOffset="256" yOffset="640"/>
+    <component base="pixel" xOffset="384" yOffset="640"/>
+    <component base="pixel" xOffset="512" yOffset="640"/>
+    <component base="pixel" yOffset="384"/>
+    <component base="pixel" xOffset="128" yOffset="384"/>
+    <component base="pixel" xOffset="256" yOffset="384"/>
+    <component base="pixel" xOffset="384" yOffset="384"/>
+    <component base="pixel" xOffset="512" yOffset="384"/>
+  </outline>
+</glyph>

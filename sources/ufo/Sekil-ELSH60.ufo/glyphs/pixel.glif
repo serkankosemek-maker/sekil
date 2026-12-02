@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pixel" format="2">
+  <advance width="128"/>
+  <outline>
+    <contour>
+      <point x="64" y="128" type="line"/>
+      <point x="39" y="128" type="line"/>
+      <point x="39" y="108" type="line"/>
+      <point x="39" y="89" type="line"/>
+      <point x="20" y="89" type="line"/>
+      <point x="0" y="89" type="line"/>
+      <point x="0" y="64" type="line"/>
+      <point x="0" y="39" type="line"/>
+      <point x="20" y="39" type="line"/>
+      <point x="39" y="39" type="line"/>
+      <point x="39" y="20" type="line"/>
+      <point x="39" y="0" type="line"/>
+      <point x="64" y="0" type="line"/>
+      <point x="89" y="0" type="line"/>
+      <point x="89" y="20" type="line"/>
+      <point x="89" y="39" type="line"/>
+      <point x="108" y="39" type="line"/>
+      <point x="128" y="39" type="line"/>
+      <point x="128" y="64" type="line"/>
+      <point x="128" y="89" type="line"/>
+      <point x="108" y="89" type="line"/>
+      <point x="89" y="89" type="line"/>
+      <point x="89" y="108" type="line"/>
+      <point x="89" y="128" type="line"/>
+    </contour>
+  </outline>
+</glyph>

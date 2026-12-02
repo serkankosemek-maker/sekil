@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni030A" format="2">
+  <unicode hex="030A"/>
+  <outline>
+    <component base="pixel" xOffset="-512" yOffset="1280"/>
+    <component base="pixel" xOffset="-640" yOffset="1152"/>
+    <component base="pixel" xOffset="-384" yOffset="1152"/>
+    <component base="pixel" xOffset="-512" yOffset="1024"/>
+  </outline>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0328" format="2">
+  <unicode hex="0328"/>
+  <outline>
+    <component base="pixel" xOffset="-512" yOffset="-128"/>
+    <component base="pixel" xOffset="-640" yOffset="-256"/>
+  </outline>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedilla" format="2">
+  <advance width="384"/>
+  <unicode hex="00B8"/>
+  <outline>
+    <component base="pixel" xOffset="128" yOffset="-128"/>
+    <component base="pixel" yOffset="-256"/>
+    <component base="pixel" xOffset="128" yOffset="-256"/>
+  </outline>
+</glyph>

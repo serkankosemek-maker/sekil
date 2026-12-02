@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iogonek" format="2">
+  <advance width="384"/>
+  <unicode hex="012F"/>
+  <outline>
+    <component base="pixel" xOffset="128" yOffset="1024"/>
+    <component base="pixel" yOffset="768"/>
+    <component base="pixel" xOffset="128" yOffset="768"/>
+    <component base="pixel" xOffset="128" yOffset="640"/>
+    <component base="pixel" xOffset="128" yOffset="512"/>
+    <component base="pixel" xOffset="128" yOffset="384"/>
+    <component base="pixel" xOffset="128" yOffset="256"/>
+    <component base="pixel" xOffset="128" yOffset="128"/>
+    <component base="pixel" xOffset="128"/>
+    <component base="pixel" xOffset="128" yOffset="-128"/>
+    <component base="pixel" yOffset="-256"/>
+  </outline>
+</glyph>

@@ -45,6 +45,16 @@ pip install -r requirements.txt
 python sekil.py ../fonts   # writes fonts/ttf and fonts/woff2
 ```
 
+### UFO sources
+
+The editable sources for font editors and for the Google Fonts toolchain are one UFO for each of the six pixel shapes (ELSH 0, 20, 40, 60, 80, 100) and `sources/Sekil.designspace`, which joins them on the Element Shape axis. They are generated from the Python sources by `sources/ufo.py`, which runs the build and exports every font with its exact OpenType feature code (`features.fea`), so the two never drift apart. Built with fontmake or gftools, the designspace gives the same glyphs, metrics, features and shaping as the Python build.
+
+```
+cd sources
+python ufo.py ../fonts          # rebuilds the fonts and regenerates the UFO sources
+gftools builder config.yaml     # builds the fonts from the UFO sources (Google Fonts toolchain)
+```
+
 ## License
 
 Copyright 2026 The Sekil Project Authors. This Font Software is licensed under the SIL Open Font License, Version 1.1 (see `OFL.txt`). The license is also available with a FAQ at https://openfontlicense.org

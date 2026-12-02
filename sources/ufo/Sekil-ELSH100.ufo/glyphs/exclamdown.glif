@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclamdown" format="2">
+  <advance width="256"/>
+  <unicode hex="00A1"/>
+  <outline>
+    <component base="pixel" yOffset="768"/>
+    <component base="pixel" yOffset="512"/>
+    <component base="pixel" yOffset="384"/>
+    <component base="pixel" yOffset="256"/>
+    <component base="pixel" yOffset="128"/>
+    <component base="pixel"/>
+    <component base="pixel" yOffset="-128"/>
+    <component base="pixel" yOffset="-256"/>
+    <component base="pixel" yOffset="-384"/>
+  </outline>
+</glyph>

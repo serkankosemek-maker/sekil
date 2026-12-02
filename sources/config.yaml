@@ -1,0 +1,4 @@
+sources:
+  - Sekil.designspace
+buildOTF: false
+buildStatic: false

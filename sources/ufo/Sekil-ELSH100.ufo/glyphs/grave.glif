@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="grave" format="2">
+  <advance width="384"/>
+  <unicode hex="0060"/>
+  <outline>
+    <component base="pixel" yOffset="1152"/>
+    <component base="pixel" xOffset="128" yOffset="1024"/>
+  </outline>
+</glyph>

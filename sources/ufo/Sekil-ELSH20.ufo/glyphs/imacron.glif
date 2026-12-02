@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="imacron" format="2">
+  <advance width="640"/>
+  <unicode hex="012B"/>
+  <outline>
+    <component base="pixel" yOffset="1024"/>
+    <component base="pixel" xOffset="128" yOffset="1024"/>
+    <component base="pixel" xOffset="256" yOffset="1024"/>
+    <component base="pixel" xOffset="384" yOffset="1024"/>
+    <component base="pixel" yOffset="768"/>
+    <component base="pixel" xOffset="128" yOffset="768"/>
+    <component base="pixel" xOffset="128" yOffset="640"/>
+    <component base="pixel" xOffset="128" yOffset="512"/>
+    <component base="pixel" xOffset="128" yOffset="384"/>
+    <component base="pixel" xOffset="128" yOffset="256"/>
+    <component base="pixel" xOffset="128" yOffset="128"/>
+    <component base="pixel" xOffset="128"/>
+  </outline>
+</glyph>

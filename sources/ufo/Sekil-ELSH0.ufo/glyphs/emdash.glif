@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emdash" format="2">
+  <advance width="1152"/>
+  <unicode hex="2014"/>
+  <outline>
+    <component base="pixel" yOffset="512"/>
+    <component base="pixel" xOffset="128" yOffset="512"/>
+    <component base="pixel" xOffset="256" yOffset="512"/>
+    <component base="pixel" xOffset="384" yOffset="512"/>
+    <component base="pixel" xOffset="512" yOffset="512"/>
+    <component base="pixel" xOffset="640" yOffset="512"/>
+    <component base="pixel" xOffset="768" yOffset="512"/>
+    <component base="pixel" xOffset="896" yOffset="512"/>
+  </outline>
+</glyph>

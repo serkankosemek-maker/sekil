@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="igrave" format="2">
+  <advance width="384"/>
+  <unicode hex="00EC"/>
+  <outline>
+    <component base="pixel" yOffset="1152"/>
+    <component base="pixel" xOffset="128" yOffset="1024"/>
+    <component base="pixel" yOffset="768"/>
+    <component base="pixel" xOffset="128" yOffset="768"/>
+    <component base="pixel" xOffset="128" yOffset="640"/>
+    <component base="pixel" xOffset="128" yOffset="512"/>
+    <component base="pixel" xOffset="128" yOffset="384"/>
+    <component base="pixel" xOffset="128" yOffset="256"/>
+    <component base="pixel" xOffset="128" yOffset="128"/>
+    <component base="pixel" xOffset="128"/>
+  </outline>
+</glyph>

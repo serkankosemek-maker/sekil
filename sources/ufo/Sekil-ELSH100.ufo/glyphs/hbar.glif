@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbar" format="2">
+  <advance width="896"/>
+  <unicode hex="0127"/>
+  <outline>
+    <component base="pixel" xOffset="128" yOffset="1280"/>
+    <component base="pixel" yOffset="1152"/>
+    <component base="pixel" xOffset="128" yOffset="1152"/>
+    <component base="pixel" xOffset="256" yOffset="1152"/>
+    <component base="pixel" xOffset="384" yOffset="1152"/>
+    <component base="pixel" xOffset="128" yOffset="1024"/>
+    <component base="pixel" xOffset="128" yOffset="896"/>
+    <component base="pixel" xOffset="128" yOffset="768"/>
+    <component base="pixel" xOffset="256" yOffset="768"/>
+    <component base="pixel" xOffset="384" yOffset="768"/>
+    <component base="pixel" xOffset="512" yOffset="768"/>
+    <component base="pixel" xOffset="128" yOffset="640"/>
+    <component base="pixel" xOffset="640" yOffset="640"/>
+    <component base="pixel" xOffset="128" yOffset="512"/>
+    <component base="pixel" xOffset="640" yOffset="512"/>
+    <component base="pixel" xOffset="128" yOffset="384"/>
+    <component base="pixel" xOffset="640" yOffset="384"/>
+    <component base="pixel" xOffset="128" yOffset="256"/>
+    <component base="pixel" xOffset="640" yOffset="256"/>
+    <component base="pixel" xOffset="128" yOffset="128"/>
+    <component base="pixel" xOffset="640" yOffset="128"/>
+    <component base="pixel" xOffset="128"/>
+    <component base="pixel" xOffset="640"/>
+  </outline>
+</glyph>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="ELSH" name="Element Shape" minimum="0" maximum="100" default="0"/>
+  </axes>
+  <sources>
+    <source filename="ufo/Sekil-ELSH0.ufo" name="Sekil-ELSH0">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Element Shape" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="ufo/Sekil-ELSH20.ufo" name="Sekil-ELSH20">
+      <location>
+        <dimension name="Element Shape" xvalue="20"/>
+      </location>
+    </source>
+    <source filename="ufo/Sekil-ELSH40.ufo" name="Sekil-ELSH40">
+      <location>
+        <dimension name="Element Shape" xvalue="40"/>
+      </location>
+    </source>
+    <source filename="ufo/Sekil-ELSH60.ufo" name="Sekil-ELSH60">
+      <location>
+        <dimension name="Element Shape" xvalue="60"/>
+      </location>
+    </source>
+    <source filename="ufo/Sekil-ELSH80.ufo" name="Sekil-ELSH80">
+      <location>
+        <dimension name="Element Shape" xvalue="80"/>
+      </location>
+    </source>
+    <source filename="ufo/Sekil-ELSH100.ufo" name="Sekil-ELSH100">
+      <location>
+        <dimension name="Element Shape" xvalue="100"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance familyname="Sekil" stylename="Regular">
+      <location>
+        <dimension name="Element Shape" xvalue="0"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

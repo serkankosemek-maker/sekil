@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemotleft" format="2">
+  <advance width="896"/>
+  <unicode hex="00AB"/>
+  <outline>
+    <component base="pixel" xOffset="256" yOffset="640"/>
+    <component base="pixel" xOffset="640" yOffset="640"/>
+    <component base="pixel" xOffset="128" yOffset="512"/>
+    <component base="pixel" xOffset="512" yOffset="512"/>
+    <component base="pixel" yOffset="384"/>
+    <component base="pixel" xOffset="384" yOffset="384"/>
+    <component base="pixel" xOffset="128" yOffset="256"/>
+    <component base="pixel" xOffset="512" yOffset="256"/>
+    <component base="pixel" xOffset="256" yOffset="128"/>
+    <component base="pixel" xOffset="640" yOffset="128"/>
+  </outline>
+</glyph>
